@@ -1,7 +1,5 @@
 # QuantBot — Multi-Asset Liquidity Sweep Trading System
 
-> Built by a 17-year-old. Designed like a prop firm.
-
 A quantitative trading signal bot that detects **institutional liquidity sweeps** across 333 symbols spanning crypto, stocks, forex, indices, and commodities — using dynamic ATR-based thresholds, RSI, Fibonacci retracements, pivot points, and Markov chain regime detection. Signals are broadcast live to all Telegram subscribers and displayed on a real-time web dashboard.
 
 ---
