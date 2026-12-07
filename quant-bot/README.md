@@ -1,5 +1,15 @@
 # QuantBot — Multi-Asset Liquidity Sweep Trading System
 
+⚠️ PROJECT UPDATE: v2.0 Developer Toolkit
+
+This repository contains the original v1.0 full-stack application (including the Telegram bot, dashboard, and scheduler).
+
+If you are looking for the optimized v2.0 Developer Toolkit (designed specifically for AI agents and Claude Code), it now has its own dedicated repository: [Link to your new Toolkit repo].
+
+You can also use the toolkit directly via the AI marketplace, Agensi: [Link to your Agensi listing].
+
+Note: Rigorous backtesting on 274 symbols showed no statistical edge for the raw signal strategy. The v2.0 toolkit is therefore provided as a calculation engine for developers, not a profitable signal service.
+
 A quantitative trading signal bot that detects **institutional liquidity sweeps** across 333 symbols spanning crypto, stocks, forex, indices, and commodities — using dynamic ATR-based thresholds, RSI, Fibonacci retracements, pivot points, and Markov chain regime detection. Signals are broadcast live to all Telegram subscribers and displayed on a real-time web dashboard.
 
 ---
