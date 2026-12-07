@@ -1,17 +1,5 @@
 # QuantBot — Multi-Asset Liquidity Sweep Trading System
 
-> ⚠️ **VERSION NOTE (v1.0 vs v2.0)**
-> This GitHub repository contains the original **v1.0** open-source version of QuantBot. 
-> 
-> In v1.0, stop losses and take profits are calculated using wide Daily ATR multipliers, meaning trades take days to resolve. 
-> 
-> The **v2.0 version** (available as a premium skill on [Agensi](https://agensi.io)) features a complete risk-management overhaul:
-> - **Sweep-based stops:** Placed just beyond the sweep wick + a tight buffer.
-> - **Fast resolution:** Take-profit targets set to 1.5x risk, resolving trades in hours instead of days.
-> - **Full Markov integration:** Used to filter out low-probability signals.
-> 
-> *If you want to run the fast-resolution v2.0 strategy in your own AI agent, check out the Agensi listing. The v1.0 code below remains free for learning and backtesting.*
-
 A quantitative trading signal bot that detects **institutional liquidity sweeps** across 333 symbols spanning crypto, stocks, forex, indices, and commodities — using dynamic ATR-based thresholds, RSI, Fibonacci retracements, pivot points, and Markov chain regime detection. Signals are broadcast live to all Telegram subscribers and displayed on a real-time web dashboard.
 
 ---
